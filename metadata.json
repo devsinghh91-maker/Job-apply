@@ -1,0 +1,5 @@
+{
+  "name": "HireFlow AI - Autonomous Job Agent",
+  "description": "An advanced AI agent that automatically searches, analyzes, and applies to jobs using LinkedIn integration and Gemini AI.",
+  "requestFramePermissions": []
+}
